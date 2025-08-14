@@ -1,0 +1,14 @@
+<effect>
+<name>Zen Shader</name>
+<description>Zen Shader</description>
+<author>GMA</author>
+<parameter>
+	<name>Separation</name>
+	<code>Separation</code>
+	<description></description>
+	<type>float</type>
+	<property>edit</property>
+	<value>0</value>
+</parameter>
+<BackgroundTexture>1</BackgroundTexture>
+</effect>
